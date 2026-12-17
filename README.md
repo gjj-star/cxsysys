@@ -240,7 +240,7 @@ AGP 8.13+ 需要 Java 17+，项目配置使用 Java 21（Zulu 发行版）。
 `gradle.properties` 中 `enableSuperToken=true` 时自动注入超级管理员 Token，免去开发阶段反复登录。生产构建应设为 `false`。
 
 ### 后端仓库
-- Gitee: https://gitee.com/mrbanana16/agarwood-plantingApi.git
+- GitHub: https://github.com/mrbanana16/cxtrace.git
 
 ---
 
